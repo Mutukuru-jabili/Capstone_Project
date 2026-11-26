@@ -1,0 +1,10 @@
+# 1) Install CPU-only PyTorch FIRST (small download):
+#      pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# 2) Then:
+#      pip install -U -r requirements.txt
+
+ultralytics
+streamlit
+pandas
+python-docx
+plotly
